@@ -111,6 +111,23 @@ If you use the `--output` flag, a JSON report will be generated.
 ]
 ```
 
+## Testing
+
+A test script `test.sh` is included to test the CLI functionality using Bash. It covers various scenarios, including valid commands and error cases.
+
+To run the test script:
+
+1.  **Make the script executable:**
+
+    ```sh
+    chmod +x test.sh
+    ```
+
+2.  **Execute the script:**
+    ```sh
+    ./test.sh
+    ```
+
 ## Code Documentation
 
 The code is organized into the following packages to ensure modularity and maintainability:
